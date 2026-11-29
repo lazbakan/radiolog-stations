@@ -1,104 +1,104 @@
 {
   "fails": {
     "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://dijimedya.radyotvonline.net/numberone": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://ssldyg2.radyotvonline.net/live/bestofyabanci.stream/chunklist.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://radyo.yayin.com.tr:6321/": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://canliyayin.semerkandradyo.com.tr/hls/Radyo/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://yayin.moralfm.com.tr:8000/moralfm": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://anadolu.liderhost.com.tr:10929/": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://radyo.duhnet.tv/ak_dtvh_slowturk": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://radyo.yayin.com.tr:4078/mp3": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "http://yayin.liderhost.net:8028/;": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://ssl120.radyotelekom.com.tr/8678/stream": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://edge.taksimbilisim.com/radyo2000/bant1/icecast.audio": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://anadolu.liderhost.com.tr:10921/": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://megaradyoiskenderun.ozelip.com/8024/stream": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://radyo.ilef.net/stream": {
-      "days": 11,
-      "last": "2026-11-28"
+      "days": 12,
+      "last": "2026-11-29"
     },
     "https://radyo1.radyo-dinle.tc/playdanceradio/stream": {
-      "days": 9,
-      "last": "2026-11-28"
+      "days": 10,
+      "last": "2026-11-29"
     },
     "https://hepsibest.radyotvonline.net/bestslow": {
-      "days": 3,
-      "last": "2026-11-28"
-    },
-    "https://radyo.yayin.com.tr:2727/stream": {
-      "days": 1,
-      "last": "2026-11-28"
+      "days": 4,
+      "last": "2026-11-29"
     },
     "https://sslyayin.radyoyayini.com:7097/stream": {
-      "days": 1,
-      "last": "2026-11-28"
+      "days": 2,
+      "last": "2026-11-29"
     },
     "https://sslyayin.netyayin.net/1313/stream": {
+      "days": 2,
+      "last": "2026-11-29"
+    },
+    "http://160.75.86.29:8088/ituklasikmp3": {
       "days": 1,
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     }
   },
   "replacements": {
