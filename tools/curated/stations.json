@@ -1602,11 +1602,12 @@
   },
   {
     "name": "Hamsi FM",
-    "url": "http://yayin.liderhost.net:8028/;",
+    "url": "https://anadolu.liderhost.com.tr/8028/stream",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "yerel",
-    "favicon": null
+    "favicon": "https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "uuid": "c98af088-15a7-42f2-b038-d293e34caf71"
   },
   {
     "name": "Kaçkar FM",

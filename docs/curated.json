@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T13:38:26Z",
+ "updated": "2026-12-01T21:02:21Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -978,7 +978,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Radyo Duygusal",
@@ -1606,11 +1606,13 @@
   },
   {
    "name": "Hamsi FM",
-   "url": "http://yayin.liderhost.net:8028/;",
+   "url": "https://anadolu.liderhost.com.tr/8028/stream",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": false
+   "favicon": "https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+   "uuid": "c98af088-15a7-42f2-b038-d293e34caf71",
+   "ok": true
   },
   {
    "name": "Kaçkar FM",
@@ -2225,6 +2227,7 @@
  ],
  "replacements": {
   "https://moondigitaledge.radyotvonline.net/radyogol/playlist.m3u8": "https://edge1.radyotvonline.net/shoutcast/play/radyogol",
-  "https://live.sinirsizhost.com.tr/8056/": "https://live.sinirsizhost.com.tr/8056/;"
+  "https://live.sinirsizhost.com.tr/8056/": "https://live.sinirsizhost.com.tr/8056/;",
+  "http://yayin.liderhost.net:8028/;": "https://anadolu.liderhost.com.tr/8028/stream"
  }
 }
