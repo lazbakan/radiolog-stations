@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T04:15:59Z",
+ "updated": "2026-12-05T11:56:07Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -272,7 +272,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Yeni Pop",
@@ -978,7 +978,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Radyo Duygusal",
@@ -2150,7 +2150,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Radyo Bilkent",
