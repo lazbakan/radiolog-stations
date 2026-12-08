@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T13:22:09Z",
+ "updated": "2026-12-08T14:24:47Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -978,7 +978,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Radyo Duygusal",
@@ -1812,7 +1812,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Bitlis FM",
