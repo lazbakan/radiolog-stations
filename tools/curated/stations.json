@@ -794,11 +794,12 @@
   },
   {
     "name": "Borusan Klasik",
-    "url": "http://23543.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
+    "url": "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "klasik",
-    "favicon": null
+    "favicon": null,
+    "uuid": "ccfd28c8-9f0a-11e9-a787-52543be04c81"
   },
   {
     "name": "TRT Nağme",

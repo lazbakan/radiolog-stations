@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T16:42:06Z",
+ "updated": "2026-12-10T18:09:24Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -798,10 +798,11 @@
   },
   {
    "name": "Borusan Klasik",
-   "url": "http://23543.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
+   "url": "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
+   "uuid": "ccfd28c8-9f0a-11e9-a787-52543be04c81",
    "ok": true
   },
   {
@@ -2166,7 +2167,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": false
   },
   {
    "name": "ST Endüstri Radyo",
@@ -2228,6 +2229,7 @@
  "replacements": {
   "https://moondigitaledge.radyotvonline.net/radyogol/playlist.m3u8": "https://edge1.radyotvonline.net/shoutcast/play/radyogol",
   "https://live.sinirsizhost.com.tr/8056/": "https://live.sinirsizhost.com.tr/8056/;",
-  "http://yayin.liderhost.net:8028/;": "https://anadolu.liderhost.com.tr/8028/stream"
+  "http://yayin.liderhost.net:8028/;": "https://anadolu.liderhost.com.tr/8028/stream",
+  "http://23543.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC": "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC"
  }
 }
