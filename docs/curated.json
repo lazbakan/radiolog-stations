@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T18:09:24Z",
+ "updated": "2026-12-11T19:33:00Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -464,7 +464,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Türk Rock FM",
@@ -1035,7 +1035,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Ulusal Arabesk",
